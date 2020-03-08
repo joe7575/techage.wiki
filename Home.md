@@ -13,7 +13,9 @@ Minetest uses Lua 5.1. The reference document for Lua 5.1 is [here](https://www.
 
 [Battery](#Battery)
 
-[Central Server](#Central Server)
+[Central Server](#CentralServer)
+[Central Server](#Central-Server)
+[Central Server](#Central_Server)
 
 
 
