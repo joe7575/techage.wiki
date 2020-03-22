@@ -2,6 +2,8 @@
 
 ### Inhaltsverzeichnis
 
+Techage Handbuch [Kapitel Einführung](https://github.com/joe7575/techage/blob/master/manuals/manual_DE.md)
+
 Techage Handbuch [Kapitel TA1](https://github.com/joe7575/techage/blob/master/manuals/manual_ta1_DE.md)
 
 Techage Handbuch [Kapitel TA2](https://github.com/joe7575/techage/blob/master/manuals/manual_ta2_DE.md)
