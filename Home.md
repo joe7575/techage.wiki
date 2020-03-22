@@ -1,4 +1,15 @@
-Weitere Informationen zum ICTA Controller gibt es hier: [ICTA Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_DE.md)
+# Techage Manual
 
-Weitere Informationen zum Lua Controller gibt es hier: [Lua Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
+### Inhaltsverzeichnis
 
+Techage Handbuch [Kapitel TA1](https://github.com/joe7575/techage/blob/master/manuals/manual_ta1_DE.md)
+
+Techage Handbuch [Kapitel TA2](https://github.com/joe7575/techage/blob/master/manuals/manual_ta2_DE.md)
+
+Techage Handbuch [Kapitel TA3](https://github.com/joe7575/techage/blob/master/manuals/manual_ta3_DE.md)
+
+Techage Handbuch [Kapitel TA4](https://github.com/joe7575/techage/blob/master/manuals/manual_ta4_DE.md)
+
+Handbuch zum [ICTA Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_DE.md)
+
+Das Handbuch [Lua Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
