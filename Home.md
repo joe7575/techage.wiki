@@ -12,4 +12,4 @@ Techage Handbuch [Kapitel TA4](https://github.com/joe7575/techage/blob/master/ma
 
 Handbuch zum [ICTA Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_DE.md)
 
-Das Handbuch [Lua Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
+Handbuch (EN) zum [Lua Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
