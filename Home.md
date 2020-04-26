@@ -1,25 +1,23 @@
-# Techage Manual
+# Techage Manuals / Handbücher
 
-(siehe weiter unten für deutsche Handbücher)
-
-
+  
 ### Table of Contents
 
-Techage Manual [chapter Intruduction](https://github.com/joe7575/techage/blob/master/manuals/manual_DE.md)
+Techage Manual [chapter Intruduction](https://github.com/joe7575/techage/blob/master/manuals/manual_EN.md)
 
-Techage Manual [chapter TA1](https://github.com/joe7575/techage/blob/master/manuals/manual_ta1_DE.md)
+Techage Manual [chapter TA1](https://github.com/joe7575/techage/blob/master/manuals/manual_ta1_EN.md)
 
-Techage Manual [chapter TA2](https://github.com/joe7575/techage/blob/master/manuals/manual_ta2_DE.md)
+Techage Manual [chapter TA2](https://github.com/joe7575/techage/blob/master/manuals/manual_ta2_EN.md)
 
-Techage Manual [chapter TA3](https://github.com/joe7575/techage/blob/master/manuals/manual_ta3_DE.md)
+Techage Manual [chapter TA3](https://github.com/joe7575/techage/blob/master/manuals/manual_ta3_EN.md)
 
-Techage Manual [chapter TA4](https://github.com/joe7575/techage/blob/master/manuals/manual_ta4_DE.md)
+Techage Manual [chapter TA4](https://github.com/joe7575/techage/blob/master/manuals/manual_ta4_EN.md)
 
-[ICTA Controller Manual](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_DE.md)
+[ICTA Controller Manual](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_EN.md)
 
 [Lua Controller Manual](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
 
-
+  
 ### Inhaltsverzeichnis
 
 Techage Handbuch [Kapitel Einführung](https://github.com/joe7575/techage/blob/master/manuals/manual_DE.md)
