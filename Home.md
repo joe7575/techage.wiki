@@ -3,7 +3,7 @@
   
 ### Table of Contents
 
-Techage Manual [chapter Intruduction](https://github.com/joe7575/techage/blob/master/manuals/manual_EN.md)
+Techage Manual [chapter Introduction](https://github.com/joe7575/techage/blob/master/manuals/manual_EN.md)
 
 Techage Manual [chapter TA1](https://github.com/joe7575/techage/blob/master/manuals/manual_ta1_EN.md)
 
