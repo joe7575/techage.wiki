@@ -1,7 +1,7 @@
 # Techage Manuals / Handbücher
 
   
-### Table of Contents
+### [Table of Contents](https://github.com/joe7575/techage/blob/master/manuals/toc_EN.md)
 
 Techage [Quick Start Guide](https://github.com/joe7575/techage/blob/master/manuals/QSG.md)
 
