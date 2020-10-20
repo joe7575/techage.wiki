@@ -19,6 +19,8 @@ Techage Manual [chapter TA4](https://github.com/joe7575/techage/blob/master/manu
 
 [Lua Controller Manual](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
 
+
+***
   
 ### [Inhaltsverzeichnis](https://github.com/joe7575/techage/blob/master/manuals/toc_DE.md)
 
