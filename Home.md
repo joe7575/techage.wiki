@@ -15,6 +15,8 @@ Techage Manual [chapter TA3](https://github.com/joe7575/techage/blob/master/manu
 
 Techage Manual [chapter TA4](https://github.com/joe7575/techage/blob/master/manuals/manual_ta4_EN.md)
 
+Techage Manual [chapter TA5](https://github.com/joe7575/techage/blob/master/manuals/manual_ta5_EN.md)
+
 [ICTA Controller Manual](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_EN.md)
 
 [Lua Controller Manual](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
@@ -35,6 +37,8 @@ Techage Handbuch [Kapitel TA2](https://github.com/joe7575/techage/blob/master/ma
 Techage Handbuch [Kapitel TA3](https://github.com/joe7575/techage/blob/master/manuals/manual_ta3_DE.md)
 
 Techage Handbuch [Kapitel TA4](https://github.com/joe7575/techage/blob/master/manuals/manual_ta4_DE.md)
+
+Techage Handbuch [Kapitel TA5](https://github.com/joe7575/techage/blob/master/manuals/manual_ta5_DE.md)
 
 Handbuch zum [ICTA Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_DE.md)
 
