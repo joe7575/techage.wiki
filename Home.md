@@ -23,6 +23,7 @@ Techage Manual [chapter TA5](https://github.com/joe7575/techage/blob/master/manu
 
 [TA4 Touchscreen](https://github.com/Thomas--S/ta4_addons/blob/master/manual_EN.md)
 
+[TA3 Terminal BASIC Mode](https://github.com/joe7575/techage/blob/master/manuals/ta3_terminal.md)
 
 ***
   
@@ -43,5 +44,7 @@ Techage Handbuch [Kapitel TA5](https://github.com/joe7575/techage/blob/master/ma
 Handbuch zum [ICTA Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_icta_controller_DE.md)
 
 Handbuch (EN) zum [Lua Controller](https://github.com/joe7575/techage/blob/master/manuals/ta4_lua_controller_EN.md)
+
+[TA3 Terminal BASIC Mode](https://github.com/joe7575/techage/blob/master/manuals/ta3_terminal.md)
 
 [TA4 Touchscreen](https://github.com/Thomas--S/ta4_addons/blob/master/manual_DE.md)
